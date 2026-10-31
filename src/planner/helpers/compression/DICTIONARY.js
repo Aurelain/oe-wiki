@@ -140,6 +140,7 @@ const DICTIONARY = {
         'skill_faction_demons',
         'skill_faction_unfrozen',
         'skill_faction_dungeon',
+        'skill_first_aid',
     ],
     artifactSword: [
         'paupers_glory_dumb_club_artifact',
@@ -155,6 +156,8 @@ const DICTIONARY = {
         'angelic_alliance_sword_of_judgement_artifact',
         'beelzebubs_blessing_demon_claw_artifact',
         'excalibur_artifact',
+        'infantryman_sword_artifact',
+        'living_arrows_elven_blade_artifact',
     ],
     artifactShield: [
         'duelists_pride_buckler_artifact',
@@ -170,6 +173,8 @@ const DICTIONARY = {
         'rule_of_shadow_the_truthseeker_artifact',
         'angelic_alliance_lions_shield_of_courage_artifact',
         'beelzebubs_blessing_chitinous_shield_artifact',
+        'greater_genie_bracers_artifact',
+        'ritual_shield_artifact',
     ],
     artifactArmor: [
         'chain_mail_artifact',
@@ -184,6 +189,7 @@ const DICTIONARY = {
         'angelic_alliance_armor_of_wonder_artifact',
         'beelzebubs_blessing_heartbeat_artifact',
         'power_of_the_dragon_father_dragon_scale_armor_artifact',
+        'leather_armor_artifact',
     ],
     artifactHelmet: [
         'head_torch_artifact',
@@ -201,6 +207,7 @@ const DICTIONARY = {
         'shamaniac_soul_gemwood_mask_artifact',
         'spellbinders_hat_artifact',
         'two_faced_mask_artifact',
+        'archmage_hood_artifact',
     ],
     artifactBoots: [
         'ethereal_knowledge_mirror_shoes_artifact',
@@ -212,6 +219,8 @@ const DICTIONARY = {
         'angelic_alliance_sandals_of_the_saint_artifact',
         'seven_league_boots_artifact',
         'warlord_boots_artifact',
+        'boots_of_dreams_artifact',
+        'enchanted_jackboots_artifact',
     ],
     artifactBelt: [
         'paupers_glory_rope_belt_artifact',
@@ -225,6 +234,9 @@ const DICTIONARY = {
         'angelic_alliance_celestial_sash_of_bliss_artifact',
         'magic_key_ring_artifact',
         'spells_in_a_bottle_artifact',
+        'ambassadors_word_ambassadors_robe_artifact',
+        'battle_mage_belt_artifact',
+        'kergar_buckle_artifact',
     ],
     artifactCape: [
         'omencaller_artifact',
@@ -238,6 +250,7 @@ const DICTIONARY = {
         'shadow_of_death_second_shade_artifact',
         'ambassadors_word_ambassadors_sash_artifact',
         'fallen_angel_wings_artifact',
+        'satchel_artifact',
     ],
     artifactRing: [
         'paupers_glory_wooden_ring_artifact',
@@ -256,6 +269,8 @@ const DICTIONARY = {
         'lords_ring_artifact',
         'seal_of_silence_artifact',
         'soulscaller_ring_artifact',
+        'alchemist_ring_hat_artifact',
+        'ward_artifact',
     ],
     artifactPouch: [
         'boreolos_foot_artifact',
@@ -301,6 +316,8 @@ const DICTIONARY = {
         'demonic_heart_artifact',
         'elixir_of_life_lifeblood_fairy_artifact',
         'pole_star_artifact',
+        'living_arrows_ripe_apple_artifact',
+        'orb_of_poisons_artifact',
     ],
     artifactBanner: [
         'holy_sigil_of_eridore_artifact',
@@ -461,6 +478,8 @@ const DICTIONARY = {
         'dragon_upg',
         'avatar',
         'lich_dragon',
+        'trickster',
+        'mummy',
     ],
 };
 

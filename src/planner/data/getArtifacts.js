@@ -125,7 +125,7 @@ function parseRow(row, rarities) {
     const [iconColumn, nameColumn, descColumn, , , slotColumn, rarityColumn, setColumn] = row.split('</td>');
 
     // Some columns:
-    const [, icon] = match(iconColumn, /([^ ]*) 2x/);
+    const [, icon] = match(iconColumn, /([^ "]*) 2x/);
     const [, name] = match(nameColumn, />([^<]+)/);
     const description = descColumn.replace(/<td.*?>/g, '');
 

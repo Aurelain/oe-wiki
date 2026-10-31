@@ -41,7 +41,11 @@ function log(...args) {
     if (redirectApi) {
         return redirectApi.log(...args);
     }
-    send('log', args);
+    if (postMessageToHost) {
+        send('log', args);
+    } else {
+        console.log(...args);
+    }
 }
 
 /**

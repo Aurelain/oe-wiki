@@ -41,7 +41,7 @@ function parseRow(row) {
     id = id.replaceAll('&#95;', '_');
 
     // icon
-    const [, icon] = match(first, /([^ ]*) 2x/);
+    const [, icon] = match(first, /([^ "]*) 2x/);
     const [, name] = match(first, /<a.*?>([^< ][^<]+)/);
     const [, faction] = match(columns[0], /<a.*?>([^< ][^<]+)/);
     const [, growth = 1] = match(columns[3], /\+(\d+)/);

@@ -87,6 +87,8 @@ function buildSubskillDefs(subskill, path) {
     parentId = parentId.replace(/_\d/, '');
     parentId = parentId.replace(/_old/, '');
     parentId = parentId.replace(/_new/, '');
+    parentId = parentId.replace(/_alt/, '');
+    parentId = parentId.replace(/_rework/, '');
 
     const def = {_type: 'SubSkillDef'};
     add(def, 'id', subskill.id);

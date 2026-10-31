@@ -47,7 +47,7 @@ async function build(...args) {
 function parseArguments(args) {
     let isDev = false;
     let isMute = false;
-    let banner = null;
+    let banner = {};
     let inputArg = undefined;
     let outputArg = undefined;
     const freeArgs = [];

@@ -73,9 +73,12 @@ async function run(root) {
     const {lang} = root.dataset;
     const images = parseImages(root);
     injectLoader(root);
+    // const skills = await getSkills(lang);
+    // console.log('skills:', skills);
+    // return;
 
     const now = Date.now();
-    mount(App, root, {
+    mount(App, '.planner', 0, {
         images,
         heroes: await getHeroes(lang),
         skills: await getSkills(lang),

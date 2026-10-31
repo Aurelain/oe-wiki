@@ -119,7 +119,7 @@ class Skill extends Component {
                 {isOpen && (
                     <Menu
                         className={MENU}
-                        maxWidth={340}
+                        maxWidth={284}
                         list={this.filterSkills(skills)}
                         onChoice={this.onMenuChoice}
                         way={SOUTH}

@@ -41,7 +41,7 @@ function parseBox(box, subA, subB, subC) {
     id = id.replaceAll('&#95;', '_');
 
     // Other fields
-    const [, icon] = match(box, /([^ ]*) 2x/);
+    const [, icon] = match(box, /([^ "]*) 2x/);
     const [, name] = match(box, /box-name.*?>.*?>([^<]*)/);
     const [, description] = match(box, /box-description.*?>([\s\S]*?)<\/div>/);
 
@@ -71,7 +71,7 @@ function parseSub(subMarkup) {
     id = id.replaceAll('&#95;', '_');
 
     // Other fields
-    const [, icon] = match(subMarkup, /([^ ]*) 2x/);
+    const [, icon] = match(subMarkup, /([^ "]*) 2x/);
     const [, name] = match(subMarkup, /box-name.*?>.*?>([^<]*)/);
     const [, description] = match(subMarkup, /box-description.*?>([\s\S]*?)<\/div>/);
 
