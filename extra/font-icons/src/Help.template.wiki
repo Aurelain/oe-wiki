@@ -1,0 +1,14 @@
+You can use game icons in wiki articles just like emoji. Copy an icon from the first column and paste it into your text, or paste the code beside it into the source editor.
+
+For example, <code>+1 &amp;#xE004; Speed</code> displays as '''+1 &#xE004; Speed'''. Include the stat name so readers can understand the bonus even if the icon doesn’t load.
+
+The middle column shows the original game image for comparison. The last column shows the token used in the game files.
+
+<table class="wikitable game-icons-help">
+<tr>
+<th scope="col">Live icon and wikitext</th>
+<th scope="col">Game image</th>
+<th scope="col">Internal game code</th>
+</tr>
+%ROWS%
+</table>

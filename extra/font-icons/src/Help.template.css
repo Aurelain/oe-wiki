@@ -1,0 +1,22 @@
+/* Help page. Reference images come from the atlas, independently of the font. */
+.game-icons-help td { text-align: center; vertical-align: middle; }
+.game-icons-help .gi-live {
+    display: inline-block;
+    font-size: 32px;
+    line-height: 1;
+    vertical-align: middle;
+    margin-inline-end: 0.3em;
+}
+.game-icons-help .gi-ref {
+    display: block;
+    width: 32px;
+    height: 32px;
+    margin: 4px auto;
+    border-radius: 3px;
+    background-color: #304050;
+    background-image: url("data:image/webp;base64,%SHEET%");
+    background-repeat: no-repeat;
+    background-size: %SIZE%;
+    box-shadow: 0 0 0 3px #304050;
+}
+.game-icons-help code { white-space: nowrap; }

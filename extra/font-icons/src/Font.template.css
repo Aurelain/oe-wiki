@@ -1,0 +1,14 @@
+/* GameIcons — replace the previous font rule and selector when updating. */
+@font-face {
+    font-family: "GameIcons";
+    src: url("data:font/woff2;base64,%FONT%") format("woff2");
+    unicode-range: %RANGES%;
+    font-style: normal;
+    font-weight: normal;
+    font-display: swap;
+}
+
+/* This covers ordinary article text. Adjust the fallback to match the skin. */
+.mw-parser-output, .game-description, .game-icons-help .gi-live {
+    font-family: "GameIcons", var(--font-family-base, sans-serif);
+}

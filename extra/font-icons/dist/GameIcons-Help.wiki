@@ -1,0 +1,133 @@
+You can use game icons in wiki articles just like emoji. Copy an icon from the first column and paste it into your text, or paste the code beside it into the source editor.
+
+For example, <code>+1 &amp;#xE004; Speed</code> displays as '''+1 &#xE004; Speed'''. Include the stat name so readers can understand the bonus even if the icon doesn’t load.
+
+The middle column shows the original game image for comparison. The last column shows the token used in the game files.
+
+<table class="wikitable game-icons-help">
+<tr>
+<th scope="col">Live icon and wikitext</th>
+<th scope="col">Game image</th>
+<th scope="col">Internal game code</th>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE001;</span> <code>&amp;#xE001;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="ATK reference" style="background-position: 0px 0px;">&#160;</div></td>
+  <td><code>[icon:ATK]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE002;</span> <code>&amp;#xE002;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="DEF reference" style="background-position: -32px 0px;">&#160;</div></td>
+  <td><code>[icon:DEF]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE003;</span> <code>&amp;#xE003;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="HP reference" style="background-position: -64px 0px;">&#160;</div></td>
+  <td><code>[icon:HP]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE004;</span> <code>&amp;#xE004;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="SPD reference" style="background-position: -96px 0px;">&#160;</div></td>
+  <td><code>[icon:SPD]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE005;</span> <code>&amp;#xE005;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="INIT reference" style="background-position: -128px 0px;">&#160;</div></td>
+  <td><code>[icon:INIT]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE006;</span> <code>&amp;#xE006;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="KNW reference" style="background-position: -160px 0px;">&#160;</div></td>
+  <td><code>[icon:KNW]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE007;</span> <code>&amp;#xE007;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="SP reference" style="background-position: 0px -32px;">&#160;</div></td>
+  <td><code>[icon:SP]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE008;</span> <code>&amp;#xE008;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="MANA reference" style="background-position: -32px -32px;">&#160;</div></td>
+  <td><code>[icon:MANA]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE009;</span> <code>&amp;#xE009;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="DMG reference" style="background-position: -64px -32px;">&#160;</div></td>
+  <td><code>[icon:DMG]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE00A;</span> <code>&amp;#xE00A;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="LUCK reference" style="background-position: -96px -32px;">&#160;</div></td>
+  <td><code>[icon:LUCK]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE00B;</span> <code>&amp;#xE00B;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="MOR reference" style="background-position: -128px -32px;">&#160;</div></td>
+  <td><code>[icon:MOR]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE00C;</span> <code>&amp;#xE00C;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="XP reference" style="background-position: -160px -32px;">&#160;</div></td>
+  <td><code>[icon:XP]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE00D;</span> <code>&amp;#xE00D;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="COMM reference" style="background-position: 0px -64px;">&#160;</div></td>
+  <td><code>[icon:COMM]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE00E;</span> <code>&amp;#xE00E;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="SCS reference" style="background-position: -32px -64px;">&#160;</div></td>
+  <td><code>[icon:SCS]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE00F;</span> <code>&amp;#xE00F;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="LAW reference" style="background-position: -64px -64px;">&#160;</div></td>
+  <td><code>[icon:LAW]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE010;</span> <code>&amp;#xE010;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="NECR reference" style="background-position: -96px -64px;">&#160;</div></td>
+  <td><code>[icon:NECR]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE011;</span> <code>&amp;#xE011;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="FOC reference" style="background-position: -128px -64px;">&#160;</div></td>
+  <td><code>[icon:FOC]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE012;</span> <code>&amp;#xE012;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="NP reference" style="background-position: -160px -64px;">&#160;</div></td>
+  <td><code>[icon:NP]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE013;</span> <code>&amp;#xE013;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="MP reference" style="background-position: 0px -96px;">&#160;</div></td>
+  <td><code>[icon:MP]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE014;</span> <code>&amp;#xE014;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="PDMG reference" style="background-position: -32px -96px;">&#160;</div></td>
+  <td><code>[icon:PDMG]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE015;</span> <code>&amp;#xE015;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="MDMG reference" style="background-position: -64px -96px;">&#160;</div></td>
+  <td><code>[icon:MDMG]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE016;</span> <code>&amp;#xE016;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="ADMG reference" style="background-position: -96px -96px;">&#160;</div></td>
+  <td><code>[icon:ADMG]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE017;</span> <code>&amp;#xE017;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="HERO reference" style="background-position: -128px -96px;">&#160;</div></td>
+  <td><code>[icon:HERO]</code></td>
+</tr>
+<tr>
+  <td><span class="gi-live" aria-hidden="true">&#xE018;</span> <code>&amp;#xE018;</code></td>
+  <td><div class="gi-ref" role="img" aria-label="UNIT reference" style="background-position: -160px -96px;">&#160;</div></td>
+  <td><code>[icon:UNIT]</code></td>
+</tr>
+</table>

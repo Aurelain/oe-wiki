@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "reserved": [["E019","E027"]],
+  "icons": [
+    {"id":"ATK","hex":"E001","source":{"left":160,"top":32,"unityRect":[160,160,32,32]}},
+    {"id":"DEF","hex":"E002","source":{"left":0,"top":96,"unityRect":[2.0761204,96,27.84776,32]}},
+    {"id":"HP","hex":"E003","source":{"left":64,"top":32,"unityRect":[64,160.06638,32,31.90687]}},
+    {"id":"SPD","hex":"E004","source":{"left":64,"top":64,"unityRect":[66.02675,128,27.89713,32]}},
+    {"id":"INIT","hex":"E005","source":{"left":0,"top":64,"unityRect":[5.0513167,128,21.921932,32]}},
+    {"id":"KNW","hex":"E006","source":{"left":32,"top":64,"unityRect":[34.07612,128,27.89713,32]}},
+    {"id":"SP","hex":"E007","source":{"left":64,"top":96,"unityRect":[64,96,32,32]}},
+    {"id":"MANA","hex":"E008","source":{"left":96,"top":96,"unityRect":[100.02675,96,23.946499,32]}},
+    {"id":"DMG","hex":"E009","source":{"left":32,"top":96,"unityRect":[35.026752,96,25.946499,32]}},
+    {"id":"LUCK","hex":"E00A","source":{"left":128,"top":32,"unityRect":[129.07613,160,29.84776,32]}},
+    {"id":"MOR","hex":"E00B","source":{"left":128,"top":64,"unityRect":[128,129.02675,32,29.960337]}},
+    {"id":"XP","hex":"E00C","source":{"left":96,"top":64,"unityRect":[96,128.05132,32,31.872562]}},
+    {"id":"COMM","hex":"E00D","source":{"left":160,"top":64,"unityRect":[160,128,32,32]}},
+    {"id":"SCS","hex":"E00E","source":{"left":160,"top":96,"unityRect":[161.00404,96,29.99192,32]}},
+    {"id":"LAW","hex":"E00F","source":{"left":128,"top":96,"unityRect":[128,96,32,32]}},
+    {"id":"NECR","hex":"E010","source":{"left":0,"top":128,"unityRect":[0.05637169,64,31.867508,32]}},
+    {"id":"FOC","hex":"E011","source":{"left":32,"top":128,"unityRect":[32,64,32,32]}},
+    {"id":"NP","hex":"E012","source":{"left":64,"top":128,"unityRect":[68.02675,64,23.946499,32]}},
+    {"id":"MP","hex":"E013","source":{"left":96,"top":128,"unityRect":[96,64,32,32]}},
+    {"id":"PDMG","hex":"E014","source":{"left":64,"top":192,"unityRect":[64,0,31.97325,32]}},
+    {"id":"MDMG","hex":"E015","source":{"left":0,"top":192,"unityRect":[0.026750982,0,30.946499,32]}},
+    {"id":"ADMG","hex":"E016","source":{"left":32,"top":192,"unityRect":[32,0,32,32]}},
+    {"id":"HERO","hex":"E017","source":{"left":160,"top":160,"unityRect":[163.01291,32,25.94418,32]}},
+    {"id":"UNIT","hex":"E018","source":{"left":96,"top":160,"unityRect":[100.108284,32.03197,22.815598,30.891909]}}
+  ]
+}
