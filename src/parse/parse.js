@@ -39,9 +39,36 @@ import UnitStat from './parsers/UnitStat.js';
 // =====================================================================================================================
 const DEBUG = new Set([
     // -- Use this to focus on only some parsers:
-    // Skill,
+    // Artifact,
+    // AstrologistEvent,
+    // AttackArchetype,
+    // AttackPassive,
+    // Building,
+    // CreatureType,
     // Difficulty,
+    // Faction,
     // Hero,
+    // HeroClass,
+    HeroSpecialization,
+    // HeroStat,
+    // HeroSubClass,
+    // ItemSet,
+    // Law,
+    // MapObject,
+    // Movement,
+    // Resource,
+    // Skill,
+    // SkillRollBand,
+    // SkillRollReplacement,
+    // SkillRollTable,
+    // Spell,
+    // StatBonusRoll,
+    // UI,
+    // UiLabel,
+    // Unit,
+    // UnitLabels,
+    // UnitShared,
+    // UnitStat,
 ]);
 
 const PARSERS = [

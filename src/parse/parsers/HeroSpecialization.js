@@ -9,6 +9,7 @@ import parseBonuses from '../helpers/parseBonuses.js';
 const IDS = new Set([
     // -- Test ids:
     // 'demon_hero_1_specialization',
+    // 'nature_hero_3_specialization',
 ]);
 
 // =====================================================================================================================

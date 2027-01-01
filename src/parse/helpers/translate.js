@@ -8,6 +8,7 @@ import patch from './patch.js';
 import assume from '../utils/assume.js';
 import log from './log.js';
 import to from '../utils/to.js';
+import REPLACEMENTS from './REPLACEMENTS.js';
 
 // =====================================================================================================================
 //  D E C L A R A T I O N S
@@ -299,8 +300,15 @@ function adaptTranslation(textId, request, langMap, data, isDebug = false) {
         }
     }
 
+    output = replaceTokens(output);
+
     isDebug && console.log('After:', output);
-    if (output.includes('NaN') || output.includes('undefined')) {
+    if (
+        output.includes('NaN') ||
+        output.includes('undefined') ||
+        output.includes('<style') ||
+        output.includes('[icon')
+    ) {
         log('Something went wrong!', target_id, textId);
     }
 
@@ -365,6 +373,16 @@ function normalizeText(text) {
  */
 function normalizeName(value, lang) {
     return lang === 'en' ? value.replaceAll('’', "'") : value; // TODO: remove this
+}
+
+/**
+ *
+ */
+function replaceTokens(text) {
+    for (const token in REPLACEMENTS) {
+        text = text.replaceAll(token, REPLACEMENTS[token]);
+    }
+    return text;
 }
 
 // =====================================================================================================================
